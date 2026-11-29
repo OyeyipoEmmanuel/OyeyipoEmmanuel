@@ -22,7 +22,13 @@ More on my [portfolio](https://devemmanuel.tech).
 
 ## Open source
 
-I like finding the unglamorous gaps in projects (fuzzing harnesses, accessibility, tooling) and fixing them. If you maintain something and need a hand, reach out.
+I like finding the unglamorous gaps in projects (fuzzing, accessibility, tooling) and fixing them. If you maintain something and need a hand, reach out.
+
+**Contributions**
+
+| Project | What I did |
+|---|---|
+| [Google OSS-Fuzz](https://github.com/google/oss-fuzz/pull/16680) | Integrated [Quinn](https://github.com/quinn-rs/quinn), the main Rust QUIC implementation, into OSS-Fuzz so it's fuzzed continuously. Approved by Quinn's maintainer and merged by Google |
 
 ## Contact
 
