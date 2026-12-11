@@ -15,9 +15,17 @@ More on my [portfolio](https://devemmanuel.tech).
 ## Stack
 
 **Languages:** TypeScript, JavaScript, Rust, Python, Solidity
+<br>
+
 **Frontend:** React, Next.js, Tailwind CSS, TanStack Query, Zustand, Redux Toolkit, shadcn/ui
+<br>
+
 **Backend:** Node.js, Express, FastAPI, Flask, Supabase
+<br>
+
 **Web3:** Solana, ethers.js, Solidity
+<br>
+
 **Tooling:** Git, Vite, Figma, cargo-fuzz
 
 ## Open source
@@ -29,6 +37,7 @@ I like finding the unglamorous gaps in projects (fuzzing, accessibility, tooling
 | Project | What I did |
 |---|---|
 | [Google OSS-Fuzz](https://github.com/google/oss-fuzz/pull/16680) | Integrated [Quinn](https://github.com/quinn-rs/quinn), the main Rust QUIC implementation, into OSS-Fuzz so it's fuzzed continuously. Approved by Quinn's maintainer and merged by Google |
+| [Quinn](https://github.com/quinn-rs/quinn/pull/3043) | Fixed undefined behavior in `quinn-udp`'s packet receive path (an uninitialized `sockaddr_storage` read during decode). Reviewed and merged by the Quinn maintainers |
 
 ## Contact
 
